@@ -1,0 +1,49 @@
+package q4;
+
+import java.util.Scanner;
+
+public class Main {
+
+	public static void main(String[] args) 
+	
+	{
+		// TODO Auto-generated method stub
+		
+		Scanner sc = new Scanner(System.in);
+		
+        ProductMetods productMetods = new ProductMetods();
+        
+        productMetods.bindingData();
+        
+        while (true)
+        {
+        	System.out.println("Enter the choice : \n1. List of mobiles with price greater than 40000\n2. Sort by product id\n3. Exit");
+        	
+        	int choice = sc.nextInt();
+        	sc.nextLine();
+        	
+			if (choice == 1) 
+			{
+				productMetods.listMobiles();
+			} 
+			
+			else if (choice == 2) 
+			
+			{
+				productMetods.sortById();	
+			} 
+			
+			else if (choice == 3) 
+			{
+				System.out.println("Exiting the program...");
+				break;
+			}
+
+			else
+			{
+				System.out.println("Invalid choice. Please try again.");
+			}
+        }
+	}
+
+}

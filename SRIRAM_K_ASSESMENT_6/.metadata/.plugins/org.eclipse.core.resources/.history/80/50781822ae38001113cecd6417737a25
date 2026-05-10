@@ -1,0 +1,70 @@
+package ScriptPack;
+
+
+import java.time.Duration;
+import java.util.List;
+
+import org.openqa.selenium.*; // import the seleinum pakages 
+import org.openqa.selenium.chrome.ChromeDriver;// import chrome
+import org.openqa.selenium.interactions.Actions;
+
+
+public class DemoBlaze 
+
+{
+
+	public static void main(String[] args) 
+	
+	{
+		// TODO Auto-generated method stub
+		
+		WebDriver driver = new ChromeDriver();
+		
+		driver.manage().window().maximize(); // to maximaize the window
+		
+		driver.get("https://demoblaze.com/"); // to call the webSite
+		
+		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10)); // using the implicitWait
+		
+		// QUESTION 1 (TO LOGIN)
+		
+		driver.findElement(By.xpath("//a[text()=\"Log in\"]")).click();
+		
+		driver.findElement(By.xpath("//input[@id=\"loginusername\"]")).sendKeys("admin");
+		
+		driver.findElement(By.xpath("//input[@id=\"loginpassword\"]")).sendKeys("admin");
+		
+		driver.findElement(By.xpath("//button[text()=\"Log in\"]")).click();
+		
+		String expect = "Welcome admin";
+		
+		String actual = driver.findElement(By.xpath("//a[text()=\"Welcome admin\"]")).getText();
+		
+		if (expect.equals(actual))
+		{
+			System.out.println("Login Successful");
+		}
+		else
+		{
+			System.out.println("Login UnSuccessful");
+		}
+		
+		
+		// QUTION 2 
+		
+		Actions act = new Actions(driver);// create a actions class
+		
+		WebElement laptop_page = driver.findElement(By.xpath("//a[text()=\"Laptops\"]"));
+		
+		laptop_page.click();
+//		act.click(laptop_page).perform();
+		
+		List<WebElement> listOfLaps = driver.findElements(By.xpath("//div[@id=\"tbodyid\"]/div/div/div/h4"));
+		
+		for (WebElement data : listOfLaps)
+		{
+			System.out.println(data.getText());
+		}
+	}
+
+}

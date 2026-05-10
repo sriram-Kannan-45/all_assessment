@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Student Registration Form</h1>
+    
+    <p>Please fill out the form below to register as a student.</p>
+    
+    <form id="registrationForm" onsubmit="return validateForm() && validateEmail() && validateYear()">
+        <label for="fullname">Full Name:</label>
+        <input type="text" id="fullname" name="fullname">
+        <span class="error" id="nameError"></span>
+        
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email">
+        <span class="error" id="emailError"></span>
+        
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob">
+        <span class="error" id="dobError"></span>
+        
+        <label>Gender:</label>
+        <div class="radio-group">
+            <input type="radio" id="male" name="gender" value="Male">
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" value="Female">
+            <label for="female">Female</label>
+            <input type="radio" id="other" name="gender" value="Other">
+            <label for="other">Other</label>
+        </div>
+        
+        <label>Languages Known:</label>
+        <div class="checkbox-group">
+            <input type="checkbox" id="english" name="language" value="English">
+            <label for="english">English</label>
+            <input type="checkbox" id="hindi" name="language" value="Hindi">
+            <label for="hindi">Hindi</label>
+            <input type="checkbox" id="telugu" name="language" value="Telugu">
+            <label for="telugu">Telugu</label>
+            <input type="checkbox" id="tamil" name="language" value="Tamil">
+            <label for="tamil">Tamil</label>
+        </div>
+        
+        <label for="course">Course:</label>
+        <select id="course" name="course">
+            <option value="">Select Course</option>
+            <option value="BE">B.E</option>
+            <option value="ME">M.E</option>
+            <option value="MBA">MBA</option>
+            <option value="MCA">MCA</option>
+        </select>
+        <span class="error" id="courseError"></span>
+        
+        <button type="submit">Submit</button>
+    </form>
+    
+    <h2>Campus Facilities</h2>
+    <ul>
+        <li>Library with vast collection of books</li>
+        <li>Computer lab with internet facility</li>
+        <li>Sports ground and gymnasium</li>
+        <li>Cafeteria with healthy food options</li>
+    </ul>
+    
+    <footer>
+        <p>&copy; 2026 Your Name</p>
+    </footer>
+    
+    <script src="validate.js"></script>
+</body>
+</html>

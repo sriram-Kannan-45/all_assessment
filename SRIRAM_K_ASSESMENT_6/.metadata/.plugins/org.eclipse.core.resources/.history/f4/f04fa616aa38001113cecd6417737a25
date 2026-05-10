@@ -1,0 +1,31 @@
+package ScriptPack;
+
+
+import org.openqa.selenium.*; // import the seleinum pakages 
+import org.openqa.selenium.chrome.ChromeDriver;// import chrome
+
+
+public class DemoBlaze 
+
+{
+
+	public static void main(String[] args) 
+	
+	{
+		// TODO Auto-generated method stub
+		
+		WebDriver driver = new ChromeDriver();
+		
+		driver.manage().window().maximize(); // to maximaize the window
+		
+		driver.get("https://demoblaze.com/"); // to call the webSite
+		
+		// QUESTION 1 (TO LOGIN)
+		
+		driver.findElement(By.xpath("//a[text()=\"Log in\"]")).click();
+		
+		
+
+	}
+
+}

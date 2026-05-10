@@ -1,0 +1,34 @@
+[INFO ] 2026-05-03 19:32:43.618 [main] LoginTest - Starting Register Test
+[INFO ] 2026-05-03 19:32:43.640 [main] Login - Opening Signup/Login page
+[INFO ] 2026-05-03 19:32:50.326 [main] Login - Entering signup name: Sriram
+[INFO ] 2026-05-03 19:32:50.541 [main] Login - Entering signup email: user1777816963639@gmail.com
+[INFO ] 2026-05-03 19:32:50.887 [main] Login - Handling Ads / iframe if present
+[WARN ] 2026-05-03 19:33:01.233 [main] Login - Ad iframe not present or already gone
+[INFO ] 2026-05-03 19:33:01.238 [main] Login - Clicking Signup button safely
+[WARN ] 2026-05-03 19:33:02.459 [main] Login - Normal click failed, using JS click
+[INFO ] 2026-05-03 19:33:04.890 [main] Login - Filling registration form
+[INFO ] 2026-05-03 19:33:05.463 [main] Login - Entering password
+[INFO ] 2026-05-03 19:33:05.636 [main] Login - Selecting DOB
+[INFO ] 2026-05-03 19:33:06.861 [main] Login - Entering address details
+[INFO ] 2026-05-03 19:33:08.511 [main] Login - Submitting account creation
+[INFO ] 2026-05-03 19:33:10.991 [main] Login - Account created successfully
+[INFO ] 2026-05-03 19:33:10.992 [main] LoginTest - Register Test Completed
+[INFO ] 2026-05-03 19:33:20.958 [TestNG-PoolService-1] LoginTest - Starting Existing User Registration Test
+[INFO ] 2026-05-03 19:33:20.958 [TestNG-PoolService-1] Login - Opening Signup/Login page
+[INFO ] 2026-05-03 19:33:24.745 [TestNG-PoolService-1] Login - Entering signup name: Sriram
+[INFO ] 2026-05-03 19:33:25.472 [TestNG-PoolService-1] Login - Entering signup email: sriram@gmail.com
+[INFO ] 2026-05-03 19:33:25.818 [TestNG-PoolService-1] Login - Handling Ads / iframe if present
+[INFO ] 2026-05-03 19:33:26.113 [TestNG-PoolService-1] Login - Clicking Signup button safely
+[INFO ] 2026-05-03 19:33:26.460 [TestNG-PoolService-1] Login - Verifying existing email error message
+[INFO ] 2026-05-03 19:33:36.755 [TestNG-PoolService-1] Login - Existing email error verified
+[INFO ] 2026-05-03 19:33:36.755 [TestNG-PoolService-1] LoginTest - Existing User Test Completed
+[INFO ] 2026-05-03 19:33:46.476 [TestNG-PoolService-1] LoginTest - Starting Valid Login Test
+[INFO ] 2026-05-03 19:33:46.476 [TestNG-PoolService-1] Login - Starting valid login
+[INFO ] 2026-05-03 19:34:37.130 [TestNG-PoolService-1] Login - Login successful
+[INFO ] 2026-05-03 19:34:37.131 [TestNG-PoolService-1] Login - Verifying logged-in user in navbar
+[INFO ] 2026-05-03 19:34:37.178 [TestNG-PoolService-1] Login - User successfully logged in
+[INFO ] 2026-05-03 19:34:37.178 [TestNG-PoolService-1] LoginTest - Valid Login Test Completed
+[INFO ] 2026-05-03 19:34:46.711 [TestNG-PoolService-1] LoginTest - Starting Invalid Login Test
+[INFO ] 2026-05-03 19:34:46.712 [TestNG-PoolService-1] Login - Starting invalid login
+[INFO ] 2026-05-03 19:35:20.356 [TestNG-PoolService-1] Login - Invalid login verified
+[INFO ] 2026-05-03 19:35:20.359 [TestNG-PoolService-1] LoginTest - Invalid Login Test Completed

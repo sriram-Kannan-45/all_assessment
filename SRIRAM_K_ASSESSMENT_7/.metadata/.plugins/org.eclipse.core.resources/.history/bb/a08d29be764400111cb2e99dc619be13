@@ -1,0 +1,104 @@
+package com.pages;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.Select;
+
+public class Login extends Base {
+
+    public Login(WebDriver driver) {
+        super(driver);
+    }
+
+    
+    private By signUp = By.xpath("//a[text()=' Signup / Login']");
+    private By regName = By.xpath("//input[@placeholder='Name']");
+    private By regEmail = By.xpath("//form[@action='/signup']//input[@placeholder='Email Address']");
+    private By signUpBtn = By.xpath("//button[text()='Signup']");
+
+    
+    private By mr = By.id("id_gender1");
+    private By passwordField = By.id("password");
+
+    private By day = By.id("days");
+    private By month = By.id("months");
+    private By year = By.id("years");
+
+    private By newsLetter = By.id("newsletter");
+    private By offers = By.id("optin");
+
+    
+    private By firstNameField = By.id("first_name");
+    private By lastNameField = By.id("last_name");
+    private By companyField = By.id("company");
+    private By addressField = By.id("address1");
+    private By address2Field = By.id("address2");
+
+    private By country = By.id("country");
+
+    private By stateField = By.id("state");
+    private By cityField = By.id("city");
+    private By zipCodeField = By.id("zipcode");
+    private By mobileField = By.id("mobile_number");
+
+    private By createAccBtn = By.xpath("//button[text()='Create Account']");
+
+    
+    public void clickSignUp(String name, String email)
+    
+    {
+
+        log.info("Clicking Signup/Login link");
+        wait.until(ExpectedConditions.visibilityOfElementLocated(signUp)).click();
+
+        log.info("Entering name: " + name);
+        wait.until(ExpectedConditions.visibilityOfElementLocated(regName)).sendKeys(name);
+
+        log.info("Entering email: " + email);
+        wait.until(ExpectedConditions.visibilityOfElementLocated(regEmail)).sendKeys(email);
+
+        log.info("Clicking Signup button");
+        wait.until(ExpectedConditions.visibilityOfElementLocated(signUpBtn)).click();
+    }
+
+   
+    public void registerForm(String password,
+                             String firstName,
+                             String lastName,
+                             String company,
+                             String address,
+                             String address2,
+                             String state,
+                             String city,
+                             String zipCode,
+                             String mobileNumber) {
+
+        wait.until(ExpectedConditions.visibilityOfElementLocated(mr)).click();
+
+        wait.until(ExpectedConditions.visibilityOfElementLocated(passwordField)).sendKeys(password);
+
+        
+        new Select(wait.until(ExpectedConditions.visibilityOfElementLocated(day))).selectByIndex(1);
+        new Select(wait.until(ExpectedConditions.visibilityOfElementLocated(month))).selectByIndex(1);
+        new Select(wait.until(ExpectedConditions.visibilityOfElementLocated(year))).selectByIndex(1);
+
+        wait.until(ExpectedConditions.visibilityOfElementLocated(newsLetter)).click();
+        wait.until(ExpectedConditions.visibilityOfElementLocated(offers)).click();
+
+        wait.until(ExpectedConditions.visibilityOfElementLocated(firstNameField)).sendKeys(firstName);
+        wait.until(ExpectedConditions.visibilityOfElementLocated(lastNameField)).sendKeys(lastName);
+        wait.until(ExpectedConditions.visibilityOfElementLocated(companyField)).sendKeys(company);
+        wait.until(ExpectedConditions.visibilityOfElementLocated(addressField)).sendKeys(address);
+        wait.until(ExpectedConditions.visibilityOfElementLocated(address2Field)).sendKeys(address2);
+
+        new Select(wait.until(ExpectedConditions.visibilityOfElementLocated(country))).selectByVisibleText("India");
+
+        wait.until(ExpectedConditions.visibilityOfElementLocated(stateField)).sendKeys(state);
+        wait.until(ExpectedConditions.visibilityOfElementLocated(cityField)).sendKeys(city);
+        wait.until(ExpectedConditions.visibilityOfElementLocated(zipCodeField)).sendKeys(zipCode);
+        wait.until(ExpectedConditions.visibilityOfElementLocated(mobileField)).sendKeys(mobileNumber);
+
+        wait.until(ExpectedConditions.visibilityOfElementLocated(createAccBtn)).click();
+    }
+}

@@ -1,0 +1,15 @@
+package com.test;
+
+import org.testng.annotations.Test;
+import com.pages.Login;
+
+public class LoginTest extends BaseTest {
+
+    @Test
+    public void loginTest() {
+
+        Login login = new Login(getDriver());  
+
+        login.clickSignUp("sriram", "sriram123@gmail.com");
+    }
+}

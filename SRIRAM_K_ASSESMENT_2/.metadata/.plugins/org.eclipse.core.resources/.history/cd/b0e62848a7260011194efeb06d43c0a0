@@ -1,0 +1,50 @@
+
+
+
+class TransactionValidator {
+    static void validate(String acc, double bal, double amt, double limit)
+            throws Exception {
+
+        if (acc == null || acc.equals("")) {
+            throw new InvalidAccountException();
+        }
+
+        if (amt > bal) {
+            throw new InsufficientFundsException(amt - bal);
+        }
+
+        if (amt > limit) {
+            throw new TransactionLimitException(limit);
+        }
+
+        System.out.println("Transaction Success");
+    }
+}
+
+
+public class Main {
+    public static void main(String[] args) {
+
+        
+        String accountId = "";
+        double balance = 1000;
+        double amount = 500;
+        double limit = 2000;
+
+        try {
+            TransactionValidator.validate(accountId, balance, amount, limit);
+
+        } catch (InvalidAccountException e) {
+            System.out.println("InvalidAccountException: " + e.getMessage());
+
+        } catch (InsufficientFundsException e) {
+            System.out.println("InsufficientFundsException: Shortfall " + e.shortfall);
+
+        } catch (TransactionLimitException e) {
+            System.out.println("TransactionLimitException: Limit " + e.limit);
+
+        } finally {
+            System.out.println("Validation complete.");
+        }
+    }
+}

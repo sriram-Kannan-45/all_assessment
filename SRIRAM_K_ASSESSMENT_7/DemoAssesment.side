@@ -1,0 +1,63 @@
+{
+  "id": "c015d0bc-5223-4304-a201-8bb246109a01",
+  "version": "2.0",
+  "name": "DemoAssesment",
+  "url": "https://tutorialsninja.com/demo",
+  "tests": [{
+    "id": "23d2760e-ff4d-4fa3-a9ba-0c39666828fa",
+    "name": "assesemnt",
+    "commands": [{
+      "id": "198b83dd-76af-4bcd-96ed-7a3dc9122e55",
+      "comment": "",
+      "command": "open",
+      "target": "/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "b766e845-fb1d-461e-9ac3-542434079e19",
+      "comment": "",
+      "command": "click",
+      "target": "xpath=//a[text()=\"https://tutorialsninja.com/demo\"]",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "a41a3542-c3e0-475c-81db-86dc1e900e6e",
+      "comment": "",
+      "command": "storeText",
+      "target": "xpath=(//span[@class='price-new'])[2]",
+      "targets": [],
+      "value": "hprice "
+    }, {
+      "id": "5ef4fcf0-df35-4857-a4ae-91f4f3eb1e6e",
+      "comment": "",
+      "command": "click",
+      "target": " xpath=//img[@title='iPhone']",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "f2691009-5935-40c8-b4b3-bed3d9f180ed",
+      "comment": "",
+      "command": "storeText",
+      "target": "xpath=//ul[@class='list-unstyled']//h2",
+      "targets": [],
+      "value": "productPrice"
+    }, {
+      "id": "4c58121d-a6d9-4d66-8c3e-9cb64e501ed9",
+      "comment": "",
+      "command": "assert",
+      "target": " ${hprice} == ${productPrice}",
+      "targets": [],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "de46d3e3-1725-494b-a294-64407d044ec9",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["23d2760e-ff4d-4fa3-a9ba-0c39666828fa"]
+  }],
+  "urls": ["https://tutorialsninja.com/demo/", "https://tutorialsninja.com/demo"],
+  "plugins": []
+}

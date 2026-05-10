@@ -1,0 +1,107 @@
+[INFO ] 2026-04-30 16:04:17.915 [TestNG-tests-1] LoginTest - Starting Register Test
+[INFO ] 2026-04-30 16:04:17.920 [TestNG-tests-1] Login - Opening Signup/Login page
+[INFO ] 2026-04-30 16:04:18.029 [TestNG-tests-2] ProductPage - Searching product: Dress
+[INFO ] 2026-04-30 16:04:27.578 [TestNG-tests-1] Login - Entering signup name: Sriram
+[INFO ] 2026-04-30 16:04:27.662 [TestNG-tests-1] Login - Entering signup email: user1777545257919@gmail.com
+[INFO ] 2026-04-30 16:04:27.795 [TestNG-tests-1] Login - Clicking Signup button
+[INFO ] 2026-04-30 16:04:59.989 [TestNG-tests-1] Login - Filling registration form
+[INFO ] 2026-04-30 16:05:00.074 [TestNG-tests-1] Login - Entering password
+[INFO ] 2026-04-30 16:05:00.184 [TestNG-tests-1] Login - Selecting DOB
+[INFO ] 2026-04-30 16:05:00.621 [TestNG-tests-1] Login - Entering address details
+[INFO ] 2026-04-30 16:05:01.545 [TestNG-tests-1] Login - Submitting account creation
+[INFO ] 2026-04-30 16:05:04.432 [TestNG-tests-1] Login - Account created successfully
+[INFO ] 2026-04-30 16:05:04.435 [TestNG-tests-1] LoginTest - Register Test Completed
+[INFO ] 2026-04-30 16:05:10.180 [TestNG-PoolService-1] LoginTest - Starting Existing User Registration Test
+[INFO ] 2026-04-30 16:05:10.180 [TestNG-PoolService-1] Login - Opening Signup/Login page
+[INFO ] 2026-04-30 16:05:13.781 [TestNG-PoolService-1] Login - Entering signup name: Sriram
+[INFO ] 2026-04-30 16:05:13.856 [TestNG-PoolService-1] Login - Entering signup email: sriram@gmail.com
+[INFO ] 2026-04-30 16:05:13.940 [TestNG-PoolService-1] Login - Clicking Signup button
+[INFO ] 2026-04-30 16:05:15.933 [TestNG-PoolService-1] Login - Verifying existing email error message
+[INFO ] 2026-04-30 16:05:15.954 [TestNG-PoolService-1] Login - Existing email error verified
+[INFO ] 2026-04-30 16:05:15.954 [TestNG-PoolService-1] LoginTest - Existing User Test Completed
+[INFO ] 2026-04-30 16:05:23.352 [TestNG-PoolService-1] LoginTest - Starting Valid Login Test
+[INFO ] 2026-04-30 16:05:23.352 [TestNG-PoolService-1] Login - Starting valid login
+[INFO ] 2026-04-30 16:05:29.151 [TestNG-PoolService-1] Login - Login successful
+[INFO ] 2026-04-30 16:05:29.152 [TestNG-PoolService-1] Login - Verifying logged-in user in navbar
+[INFO ] 2026-04-30 16:05:29.176 [TestNG-PoolService-1] Login - User successfully logged in
+[INFO ] 2026-04-30 16:05:29.176 [TestNG-PoolService-1] LoginTest - Valid Login Test Completed
+[INFO ] 2026-04-30 16:05:33.837 [TestNG-PoolService-1] LoginTest - Starting Invalid Login Test
+[INFO ] 2026-04-30 16:05:33.837 [TestNG-PoolService-1] Login - Starting invalid login
+[INFO ] 2026-04-30 16:05:36.442 [TestNG-PoolService-1] Login - Invalid login verified
+[INFO ] 2026-04-30 16:05:36.442 [TestNG-PoolService-1] LoginTest - Invalid Login Test Completed
+[INFO ] 2026-04-30 16:11:40.073 [TestNG-tests-2] ProductPage - Searching product: Dress
+[INFO ] 2026-04-30 16:11:41.896 [TestNG-tests-1] LoginTest - Starting Register Test
+[INFO ] 2026-04-30 16:11:41.900 [TestNG-tests-1] Login - Opening Signup/Login page
+[INFO ] 2026-04-30 16:11:43.392 [TestNG-tests-1] Login - Entering signup name: Sriram
+[INFO ] 2026-04-30 16:11:43.542 [TestNG-tests-1] Login - Entering signup email: user1777545701900@gmail.com
+[INFO ] 2026-04-30 16:11:43.686 [TestNG-tests-1] Login - Clicking Signup button
+[INFO ] 2026-04-30 16:11:45.229 [TestNG-tests-1] Login - Filling registration form
+[INFO ] 2026-04-30 16:11:45.336 [TestNG-tests-1] Login - Entering password
+[INFO ] 2026-04-30 16:11:45.411 [TestNG-tests-1] Login - Selecting DOB
+[INFO ] 2026-04-30 16:11:45.885 [TestNG-tests-1] Login - Entering address details
+[INFO ] 2026-04-30 16:11:46.610 [TestNG-tests-1] Login - Submitting account creation
+[INFO ] 2026-04-30 16:11:49.587 [TestNG-tests-1] Login - Account created successfully
+[INFO ] 2026-04-30 16:11:49.587 [TestNG-tests-1] LoginTest - Register Test Completed
+[INFO ] 2026-04-30 16:11:57.075 [TestNG-PoolService-1] LoginTest - Starting Existing User Registration Test
+[INFO ] 2026-04-30 16:11:57.076 [TestNG-PoolService-1] Login - Opening Signup/Login page
+[INFO ] 2026-04-30 16:11:58.152 [TestNG-PoolService-1] Login - Entering signup name: Sriram
+[INFO ] 2026-04-30 16:11:58.302 [TestNG-PoolService-1] Login - Entering signup email: sriram@gmail.com
+[INFO ] 2026-04-30 16:11:58.437 [TestNG-PoolService-1] Login - Clicking Signup button
+[INFO ] 2026-04-30 16:11:59.959 [TestNG-PoolService-1] Login - Verifying existing email error message
+[INFO ] 2026-04-30 16:11:59.993 [TestNG-PoolService-1] Login - Existing email error verified
+[INFO ] 2026-04-30 16:11:59.993 [TestNG-PoolService-1] LoginTest - Existing User Test Completed
+[INFO ] 2026-04-30 16:12:06.297 [TestNG-PoolService-1] LoginTest - Starting Valid Login Test
+[INFO ] 2026-04-30 16:12:06.301 [TestNG-PoolService-1] Login - Starting valid login
+[INFO ] 2026-04-30 16:12:16.045 [TestNG-PoolService-1] LoginTest - Starting Invalid Login Test
+[INFO ] 2026-04-30 16:12:16.048 [TestNG-PoolService-1] Login - Starting invalid login
+[INFO ] 2026-04-30 16:12:19.783 [TestNG-PoolService-1] Login - Invalid login verified
+[INFO ] 2026-04-30 16:12:19.783 [TestNG-PoolService-1] LoginTest - Invalid Login Test Completed
+[INFO ] 2026-04-30 16:14:05.219 [main] LoginTest - Starting Register Test
+[INFO ] 2026-04-30 16:14:05.227 [main] Login - Opening Signup/Login page
+[INFO ] 2026-04-30 16:14:06.831 [main] Login - Entering signup name: Sriram
+[INFO ] 2026-04-30 16:14:07.008 [main] Login - Entering signup email: user1777545845227@gmail.com
+[INFO ] 2026-04-30 16:14:07.166 [main] Login - Clicking Signup button
+[INFO ] 2026-04-30 16:15:08.266 [TestNG-PoolService-1] LoginTest - Starting Existing User Registration Test
+[INFO ] 2026-04-30 16:15:08.268 [TestNG-PoolService-1] Login - Opening Signup/Login page
+[INFO ] 2026-04-30 16:15:10.910 [TestNG-PoolService-1] Login - Entering signup name: Sriram
+[INFO ] 2026-04-30 16:15:11.061 [TestNG-PoolService-1] Login - Entering signup email: sriram@gmail.com
+[INFO ] 2026-04-30 16:15:11.153 [TestNG-PoolService-1] Login - Clicking Signup button
+[INFO ] 2026-04-30 16:15:12.794 [TestNG-PoolService-1] Login - Verifying existing email error message
+[INFO ] 2026-04-30 16:15:12.828 [TestNG-PoolService-1] Login - Existing email error verified
+[INFO ] 2026-04-30 16:15:12.828 [TestNG-PoolService-1] LoginTest - Existing User Test Completed
+[INFO ] 2026-04-30 16:15:18.339 [TestNG-PoolService-1] LoginTest - Starting Valid Login Test
+[INFO ] 2026-04-30 16:15:18.340 [TestNG-PoolService-1] Login - Starting valid login
+[INFO ] 2026-04-30 16:15:22.225 [TestNG-PoolService-1] Login - Login successful
+[INFO ] 2026-04-30 16:15:22.225 [TestNG-PoolService-1] Login - Verifying logged-in user in navbar
+[INFO ] 2026-04-30 16:15:22.258 [TestNG-PoolService-1] Login - User successfully logged in
+[INFO ] 2026-04-30 16:15:22.258 [TestNG-PoolService-1] LoginTest - Valid Login Test Completed
+[INFO ] 2026-04-30 16:15:27.830 [TestNG-PoolService-1] LoginTest - Starting Invalid Login Test
+[INFO ] 2026-04-30 16:15:27.830 [TestNG-PoolService-1] Login - Starting invalid login
+[INFO ] 2026-04-30 16:15:31.074 [TestNG-PoolService-1] Login - Invalid login verified
+[INFO ] 2026-04-30 16:15:31.074 [TestNG-PoolService-1] LoginTest - Invalid Login Test Completed
+[INFO ] 2026-04-30 16:23:12.189 [main] LoginTest - Starting Register Test
+[INFO ] 2026-04-30 16:23:12.196 [main] Login - Opening Signup/Login page
+[INFO ] 2026-04-30 16:23:14.962 [main] Login - Entering signup name: Sriram
+[INFO ] 2026-04-30 16:23:15.051 [main] Login - Entering signup email: user1777546392196@gmail.com
+[INFO ] 2026-04-30 16:23:15.216 [main] Login - Handling Ads / iframe if present
+[INFO ] 2026-04-30 16:23:15.250 [main] Login - Clicking Signup button safely
+[INFO ] 2026-04-30 16:23:15.378 [main] Login - Filling registration form
+[INFO ] 2026-04-30 16:24:10.757 [TestNG-PoolService-1] LoginTest - Starting Existing User Registration Test
+[INFO ] 2026-04-30 16:24:10.759 [TestNG-PoolService-1] Login - Opening Signup/Login page
+[INFO ] 2026-04-30 16:24:13.377 [TestNG-PoolService-1] Login - Entering signup name: Sriram
+[INFO ] 2026-04-30 16:24:13.538 [TestNG-PoolService-1] Login - Entering signup email: sriram@gmail.com
+[INFO ] 2026-04-30 16:24:13.627 [TestNG-PoolService-1] Login - Handling Ads / iframe if present
+[INFO ] 2026-04-30 16:24:13.640 [TestNG-PoolService-1] Login - Clicking Signup button safely
+[INFO ] 2026-04-30 16:24:15.810 [TestNG-PoolService-1] Login - Verifying existing email error message
+[INFO ] 2026-04-30 16:24:15.853 [TestNG-PoolService-1] Login - Existing email error verified
+[INFO ] 2026-04-30 16:24:15.853 [TestNG-PoolService-1] LoginTest - Existing User Test Completed
+[INFO ] 2026-04-30 16:24:21.487 [TestNG-PoolService-1] LoginTest - Starting Valid Login Test
+[INFO ] 2026-04-30 16:24:21.488 [TestNG-PoolService-1] Login - Starting valid login
+[INFO ] 2026-04-30 16:24:26.036 [TestNG-PoolService-1] Login - Login successful
+[INFO ] 2026-04-30 16:24:26.036 [TestNG-PoolService-1] Login - Verifying logged-in user in navbar
+[INFO ] 2026-04-30 16:24:26.135 [TestNG-PoolService-1] Login - User successfully logged in
+[INFO ] 2026-04-30 16:24:26.135 [TestNG-PoolService-1] LoginTest - Valid Login Test Completed
+[INFO ] 2026-04-30 16:24:31.315 [TestNG-PoolService-1] LoginTest - Starting Invalid Login Test
+[INFO ] 2026-04-30 16:24:31.316 [TestNG-PoolService-1] Login - Starting invalid login
+[INFO ] 2026-04-30 16:25:06.034 [TestNG-PoolService-1] Login - Invalid login verified
+[INFO ] 2026-04-30 16:25:06.034 [TestNG-PoolService-1] LoginTest - Invalid Login Test Completed

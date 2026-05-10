@@ -1,0 +1,18 @@
+package com.Listener;
+
+import org.testng.*;
+
+public class itestListner implements ITestListener {
+
+    public void onTestSuccess(ITestResult result) {
+        System.out.println("PASS: " + result.getName());
+    }
+
+    public void onTestFailure(ITestResult result) {
+        System.out.println("FAIL: " + result.getName());
+    }
+
+    public void onTestSkipped(ITestResult result) {
+        System.out.println("SKIP: " + result.getName());
+    }
+}

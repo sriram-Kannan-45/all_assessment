@@ -1,0 +1,146 @@
+package assessment;
+
+import java.time.Duration;
+import java.util.*;
+import org.openqa.selenium.*;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.interactions.Actions;
+import org.openqa.selenium.support.ui.*;
+
+public class DemoblazeTest {
+
+    public static void main(String[] args) throws InterruptedException {
+
+        WebDriver driver = new ChromeDriver();
+        driver.manage().window().maximize();
+
+        WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
+        JavascriptExecutor js = (JavascriptExecutor) driver;
+        Actions actions = new Actions(driver);
+
+        // ==========================
+        // Question 1: Login
+        // ==========================
+        driver.get("https://demoblaze.com/");
+
+        driver.findElement(By.id("login2")).click();
+
+        wait.until(ExpectedConditions.visibilityOfElementLocated(By.id("loginusername")));
+
+        driver.findElement(By.id("loginusername")).sendKeys("your_username");
+        driver.findElement(By.id("loginpassword")).sendKeys("your_password");
+
+        driver.findElement(By.xpath("//button[text()='Log in']")).click();
+
+        // Validate login
+        wait.until(ExpectedConditions.visibilityOfElementLocated(By.id("nameofuser")));
+
+        String userText = driver.findElement(By.id("nameofuser")).getText();
+        if (userText.contains("Welcome")) {
+            System.out.println("Login Successful");
+        }
+
+        // ==========================
+        // Question 2: Laptops + Sorting
+        // ==========================
+        driver.findElement(By.linkText("Laptops")).click();
+
+        Thread.sleep(2000);
+
+        List<WebElement> laptops = driver.findElements(By.cssSelector(".card-title a"));
+
+        List<String> laptopNames = new ArrayList<>();
+
+        for (WebElement lap : laptops) {
+            laptopNames.add(lap.getText());
+        }
+
+        // Sort ascending
+        Collections.sort(laptopNames);
+
+        // Store in Set
+        Set<String> sortedSet = new LinkedHashSet<>(laptopNames);
+
+        System.out.println("Sorted Laptop List:");
+        for (String name : sortedSet) {
+            System.out.println("Found Laptop: " + name);
+        }
+
+        // Scroll to MacBook Pro using JS
+        WebElement macbook = driver.findElement(By.linkText("MacBook Pro"));
+        js.executeScript("arguments[0].scrollIntoView(true);", macbook);
+
+        // Action class usage (move to element)
+        actions.moveToElement(macbook).perform();
+
+        if (macbook.getText().equals("MacBook Pro")) {
+            System.out.println("MacBook Pro verified");
+        }
+
+        // ==========================
+        // Question 3: Add to Cart
+        // ==========================
+        macbook.click();
+
+        wait.until(ExpectedConditions.visibilityOfElementLocated(By.linkText("Add to cart")));
+
+        driver.findElement(By.linkText("Add to cart")).click();
+
+        // Handle Alert
+        wait.until(ExpectedConditions.alertIsPresent());
+        Alert alert = driver.switchTo().alert();
+        alert.accept();
+
+        System.out.println("Product added to cart");
+        System.out.println("MacBook Pro added to cart.");
+
+        // Go to cart
+        driver.findElement(By.id("cartur")).click();
+
+        wait.until(ExpectedConditions.visibilityOfElementLocated(By.xpath("//td[text()='MacBook Pro']")));
+
+        String productName = driver.findElement(By.xpath("//td[text()='MacBook Pro']")).getText();
+        String productPrice = driver.findElement(By.xpath("//td[text()='MacBook Pro']/following-sibling::td")).getText();
+
+        System.out.println("Product Name: " + productName);
+        System.out.println("Product Price: " + productPrice);
+        System.out.println("Product Name and Cost verified successfully");
+
+        // ==========================
+        // Question 4: Place Order
+        // ==========================
+        driver.findElement(By.xpath("//button[text()='Place Order']")).click();
+
+        wait.until(ExpectedConditions.visibilityOfElementLocated(By.id("name")));
+
+        driver.findElement(By.id("name")).sendKeys("Sriram");
+        driver.findElement(By.id("country")).sendKeys("India");
+        driver.findElement(By.id("city")).sendKeys("Salem");
+        driver.findElement(By.id("card")).sendKeys("123456789");
+        driver.findElement(By.id("month")).sendKeys("04");
+        driver.findElement(By.id("year")).sendKeys("2026");
+
+        driver.findElement(By.xpath("//button[text()='Purchase']")).click();
+
+        wait.until(ExpectedConditions.visibilityOfElementLocated(By.cssSelector(".sweet-alert")));
+
+        String purchaseText = driver.findElement(By.cssSelector(".sweet-alert")).getText();
+
+        if (purchaseText.contains("Id")) {
+            System.out.println("Order is placed successfully");
+            System.out.println(purchaseText);
+        } else {
+            System.out.println("Order is Unsuccessful");
+        }
+
+        // ==========================
+        // Question 5: Alert Handling
+        // ==========================
+        driver.findElement(By.xpath("//button[text()='OK']")).click();
+
+        System.out.println("Alert handled successfully.");
+
+        // Close browser
+        driver.quit();
+    }
+}

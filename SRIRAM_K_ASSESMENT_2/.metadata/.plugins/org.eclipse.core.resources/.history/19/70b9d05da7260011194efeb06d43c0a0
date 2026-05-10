@@ -1,0 +1,10 @@
+package q3;
+
+class InsufficientFundsException extends Exception {
+    double shortfall;
+
+    public InsufficientFundsException(double shortfall) {
+        super("Insufficient funds");
+        this.shortfall = shortfall;
+    }
+}

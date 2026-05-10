@@ -1,0 +1,45 @@
+package q3;
+
+class BankTransactionException
+
+{
+	private int accID  , limt ;
+	
+	private double balance , amount ;
+
+	
+	
+	public BankTransactionException(int accID, int limt, double balance, double amount) 
+	
+	{
+		super();
+		this.accID = accID;
+		this.limt = limt;
+		this.balance = balance;
+		this.amount = amount;
+	}
+	
+	
+
+	public int getAccID() 
+	{
+		return accID;
+	}
+
+	public int getLimt() 
+	{
+		return limt;
+	}
+
+	public double getBalance() 
+	{
+		return balance;
+	}
+
+	public double getAmount() 
+	{
+		return amount;
+	}
+	
+	
+}

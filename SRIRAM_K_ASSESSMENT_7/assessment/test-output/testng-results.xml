@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-03T19:32:33 IST" name="Default suite" finished-at="2026-05-03T19:35:20 IST" duration-ms="167308">
+    <groups>
+    </groups>
+    <test started-at="2026-05-03T19:32:33 IST" name="Default test" finished-at="2026-05-03T19:35:20 IST" duration-ms="167308">
+      <class name="com.test.LoginTest">
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:com.test.LoginTest@58be6e8]" started-at="2026-05-03T19:32:33 IST" name="beforeMethod" finished-at="2026-05-03T19:32:43 IST" duration-ms="9966" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="registerTest()[pri:1, instance:com.test.LoginTest@58be6e8]" started-at="2026-05-03T19:32:43 IST" name="registerTest" finished-at="2026-05-03T19:33:10 IST" duration-ms="27394" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- registerTest -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:com.test.LoginTest@58be6e8]" started-at="2026-05-03T19:33:10 IST" name="afterMethod" finished-at="2026-05-03T19:33:11 IST" duration-ms="427" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:com.test.LoginTest@58be6e8]" started-at="2026-05-03T19:33:12 IST" name="beforeMethod" finished-at="2026-05-03T19:33:20 IST" duration-ms="8031" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="registerExistingUser(java.lang.String,java.lang.String)[pri:2, instance:com.test.LoginTest@58be6e8]" started-at="2026-05-03T19:33:20 IST" name="registerExistingUser" data-provider="iexistsData" finished-at="2026-05-03T19:33:36 IST" duration-ms="15829" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Sriram]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[sriram@gmail.com]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- registerExistingUser -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:com.test.LoginTest@58be6e8]" started-at="2026-05-03T19:33:36 IST" name="afterMethod" finished-at="2026-05-03T19:33:37 IST" duration-ms="383" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:com.test.LoginTest@58be6e8]" started-at="2026-05-03T19:33:37 IST" name="beforeMethod" finished-at="2026-05-03T19:33:46 IST" duration-ms="9213" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="loginTest(java.lang.String,java.lang.String)[pri:3, instance:com.test.LoginTest@58be6e8]" started-at="2026-05-03T19:33:46 IST" name="loginTest" data-provider="validData" finished-at="2026-05-03T19:34:37 IST" duration-ms="50705" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[sriramtitoo@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Test@123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTest -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:com.test.LoginTest@58be6e8]" started-at="2026-05-03T19:34:37 IST" name="afterMethod" finished-at="2026-05-03T19:34:37 IST" duration-ms="350" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:com.test.LoginTest@58be6e8]" started-at="2026-05-03T19:34:37 IST" name="beforeMethod" finished-at="2026-05-03T19:34:46 IST" duration-ms="9081" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="incorrectLoginTest(java.lang.String,java.lang.String)[pri:4, instance:com.test.LoginTest@58be6e8]" started-at="2026-05-03T19:34:46 IST" name="incorrectLoginTest" data-provider="invalidData" finished-at="2026-05-03T19:35:20 IST" duration-ms="33662" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[sriram@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[titoo]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- incorrectLoginTest -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:com.test.LoginTest@58be6e8]" started-at="2026-05-03T19:35:20 IST" name="afterMethod" finished-at="2026-05-03T19:35:20 IST" duration-ms="506" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+      </class> <!-- com.test.LoginTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

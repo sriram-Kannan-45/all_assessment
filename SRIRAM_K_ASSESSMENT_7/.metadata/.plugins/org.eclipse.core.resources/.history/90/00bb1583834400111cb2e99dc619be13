@@ -1,0 +1,57 @@
+package com.test;
+
+import org.testng.annotations.Test;
+import com.pages.Login;
+
+public class LoginTest extends BaseTest {
+
+    // 1. Register new user
+    @Test(priority = 1)
+    public void registerTest() {
+
+        Login login = new Login(getDriver());
+
+        String email = "user" + System.currentTimeMillis() + "@gmail.com";
+
+        login.clickSignUp("Sriram", email);
+
+        login.registerForm(
+                "Test@123",
+                "Sriram",
+                "Titoo",
+                "ABC Pvt Ltd",
+                "Chennai",
+                "Tamil Nadu",
+                "TN",
+                "Chennai",
+                "600001",
+                "9876543210"
+        );
+    }
+
+    // 2. Register existing user
+    @Test(priority = 2)
+    public void registerExistingUser() {
+
+        Login login = new Login(getDriver());
+
+        login.clickSignUp("Sriram", "existing@gmail.com");
+        // you can assert error if needed
+    }
+
+    // 3. Valid Login
+    @Test(priority = 3, dataProvider = "validData", dataProviderClass = com.utilities.excelData.class)
+    public void loginTest(String email, String password) {
+
+        Login login = new Login(getDriver());
+        login.valLogin(email, password);
+    }
+
+    // 4. Invalid Login
+    @Test(priority = 4, dataProvider = "invalidData", dataProviderClass = com.utilities.excelData.class)
+    public void incorrectLoginTest(String email, String password) {
+
+        Login login = new Login(getDriver());
+        login.invalidLogin(email, password);
+    }
+}

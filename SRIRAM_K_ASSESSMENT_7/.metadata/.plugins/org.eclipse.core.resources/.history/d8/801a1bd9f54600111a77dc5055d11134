@@ -1,0 +1,128 @@
+package com.pages;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.testng.Assert;
+
+public class LoginPage extends BasePage
+
+{
+
+	public LoginPage(WebDriver driver) 
+	
+	{
+		super(driver);
+		// TODO Auto-generated constructor stub
+	}
+
+	By signupLoginBtn = By.xpath("//a[contains(text(),'Signup ')]");
+
+	By loginUsername = By.xpath("//input[@data-qa=\"login-email\" and @placeholder= \"Email Address\"]");
+
+	By loginPassword = By.xpath("//input[@data-qa=\"login-password\" and @placeholder= \"Password\"]");
+
+	By loginBtn = By.xpath("//button[@data-qa=\"login-button\" and text()= \"Login\"]");
+
+	By logOutBtn = By.xpath("//a[contains(text(),'Logout')]");
+	
+	By loginErrorMsg = By.xpath("//p[contains(text(),'Your email or password is incorrect!')]");
+	
+	By regName = By.xpath("//input[@data-qa=\"signup-name\" and @placeholder= \"Name\"]");
+	
+	By regEmail = By.xpath("//input[@data-qa=\"signup-email\" and @placeholder= \"Email Address\"]");
+	
+	By worngRegMsg = By.xpath("//p[contains(text(),'Email Address already exist!')]");
+	
+	
+	public void alreadyExistingUser(String name , String email)
+	{
+		log.info("Attempting to sign up with existing user: " + name);
+		
+		wait.until(ExpectedConditions.visibilityOfElementLocated(regName)).sendKeys(name);
+		
+		log.info("Entered name: " + name);
+		
+		wait.until(ExpectedConditions.visibilityOfElementLocated(regEmail)).sendKeys(email);
+		
+		log.info("Entered email: " + email);
+		
+		wait.until(ExpectedConditions.elementToBeClickable(signupLoginBtn)).click();
+		
+		log.info("Clicked on signup/login button");
+		
+		String actual = wait.until(ExpectedConditions.visibilityOfElementLocated(worngRegMsg)).getText();
+		
+		String expected = "Email Address already exist!";
+		
+		Assert.assertEquals(actual, expected, "Existing user registration test failed: Expected error message not displayed");
+		
+		log.info("Existing user registration test passed: Correct error message displayed");
+		
+		
+	}
+	
+	public void login(String email, String password)
+
+	{
+		log.info("Attempting to log in with email: " + email);
+		
+		wait.until(ExpectedConditions.elementToBeClickable(signupLoginBtn)).click();
+
+		wait.until(ExpectedConditions.visibilityOfElementLocated(loginUsername)).sendKeys(email);
+
+		log.info("Entered email: " + email);
+		wait.until(ExpectedConditions.visibilityOfElementLocated(loginPassword)).sendKeys(password);
+
+		log.info("Entered password: " + password);
+		
+		wait.until(ExpectedConditions.elementToBeClickable(loginBtn)).click();
+		
+		log.info("Clicked on login button");
+		
+		log.info("Waiting for logout button to be visible after login");
+		
+		String actual = wait.until(ExpectedConditions.visibilityOfElementLocated(logOutBtn)).getText();
+		
+		String expected = "Logout";
+		
+		Assert.assertEquals(actual, expected, "Login failed: Logout button not found after login");
+		
+	}
+	
+	
+
+	public void invalidLogin(String email, String password)
+	
+	{
+		// TODO Auto-generated method stub
+		
+		log.info("Attempting to log in with invalid credentials: " + email);
+
+		wait.until(ExpectedConditions.elementToBeClickable(signupLoginBtn)).click();
+
+		wait.until(ExpectedConditions.visibilityOfElementLocated(loginUsername)).sendKeys(email);
+
+		log.info("Entered email: " + email);
+		wait.until(ExpectedConditions.visibilityOfElementLocated(loginPassword)).sendKeys(password);
+
+		log.info("Entered password: " + password);
+
+		wait.until(ExpectedConditions.elementToBeClickable(loginBtn)).click();
+
+		log.info("Clicked on login button");
+
+		log.info("Waiting for error message to be visible after invalid login attempt");
+
+		String actual = wait.until(ExpectedConditions.visibilityOfElementLocated(loginErrorMsg)).getText();
+
+		String expected = "Your email or password is incorrect!";
+
+		Assert.assertEquals(actual, expected, "Invalid login test failed: Expected error message not displayed");
+
+		
+	}
+
+	
+
+}

@@ -1,0 +1,22 @@
+package com.tests;
+
+import org.testng.annotations.Test;
+import org.testng.annotations.DataProvider;
+
+public class LoginTest extends BaseTest	
+
+{
+  
+	@Test
+	
+	public void loginTest() {
+		com.pages.LoginPage loginPage = new com.pages.LoginPage(getDriver());
+
+		loginPage.login("sriramtitoo@gmail.com","Test@123");
+		
+		
+
+	}
+  
+  
+}

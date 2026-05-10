@@ -1,0 +1,44 @@
+package com.test;
+
+import org.testng.annotations.Test;
+
+import com.pages.*;
+
+public class Test2_EcommerceFlow extends BaseTest {
+
+    ProductPage product;
+    WishlistPage wishlist;
+    CartPage cart;
+    CheckoutPage checkout;
+
+    @Test(priority = 1)
+    public void searchProduct() {
+
+        product = new ProductPage(getDriver());
+        product.searchProduct("Dress");
+    }
+
+    @Test(priority = 2, dependsOnMethods = "searchProduct")
+    public void addWishlist() {
+
+        product = new ProductPage(getDriver());
+        product.addToWishlist();
+
+        wishlist = new WishlistPage(getDriver());
+        wishlist.verifyWishlist();
+    }
+
+    @Test(priority = 3, dependsOnMethods = "addWishlist")
+    public void checkoutFlow() {
+
+        wishlist = new WishlistPage(getDriver());
+        wishlist.moveToCart();
+
+        cart = new CartPage(getDriver());
+        cart.verifyCart();
+        cart.proceedCheckout();
+
+        checkout = new CheckoutPage(getDriver());
+        checkout.completeCheckout();
+    }
+}

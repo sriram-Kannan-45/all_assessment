@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-03T19:22:31 IST" name="Suite" finished-at="2026-05-03T19:24:50 IST" duration-ms="139796">
+    <groups>
+    </groups>
+    <test started-at="2026-05-03T19:22:31 IST" name="Test" finished-at="2026-05-03T19:24:50 IST" duration-ms="139796">
+      <class name="com.tests.LoginTest">
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:com.tests.LoginTest@397fbdb]" started-at="2026-05-03T19:22:32 IST" name="beforeMethod" finished-at="2026-05-03T19:23:44 IST" duration-ms="71714" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:com.tests.LoginTest@397fbdb]" started-at="2026-05-03T19:22:32 IST" name="beforeMethod" finished-at="2026-05-03T19:23:39 IST" duration-ms="66843" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:com.tests.LoginTest@397fbdb]" started-at="2026-05-03T19:22:32 IST" name="beforeMethod" finished-at="2026-05-03T19:23:49 IST" duration-ms="77417" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="existingUserLoginTest(java.lang.String,java.lang.String)[pri:0, instance:com.tests.LoginTest@397fbdb]" started-at="2026-05-03T19:23:39 IST" name="existingUserLoginTest" data-provider="existsData" finished-at="2026-05-03T19:24:05 IST" duration-ms="25791" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Sriram]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[sriram@gmail.com]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- existingUserLoginTest -->
+        <test-method signature="invalidLoginTest(java.lang.String,java.lang.String)[pri:0, instance:com.tests.LoginTest@397fbdb]" started-at="2026-05-03T19:23:44 IST" name="invalidLoginTest" data-provider="invalidData" finished-at="2026-05-03T19:24:43 IST" duration-ms="59477" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[sriram@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[titoo]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidLoginTest -->
+        <test-method signature="loginTest(java.lang.String,java.lang.String)[pri:0, instance:com.tests.LoginTest@397fbdb]" started-at="2026-05-03T19:23:49 IST" name="loginTest" data-provider="validData" finished-at="2026-05-03T19:24:50 IST" duration-ms="60570" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[sriramtitoo@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Test@123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTest -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:com.tests.LoginTest@397fbdb]" started-at="2026-05-03T19:24:05 IST" name="afterMethod" finished-at="2026-05-03T19:24:06 IST" duration-ms="1331" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:com.tests.LoginTest@397fbdb]" started-at="2026-05-03T19:24:43 IST" name="afterMethod" finished-at="2026-05-03T19:24:44 IST" duration-ms="702" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:com.tests.LoginTest@397fbdb]" started-at="2026-05-03T19:24:50 IST" name="afterMethod" finished-at="2026-05-03T19:24:50 IST" duration-ms="433" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+      </class> <!-- com.tests.LoginTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

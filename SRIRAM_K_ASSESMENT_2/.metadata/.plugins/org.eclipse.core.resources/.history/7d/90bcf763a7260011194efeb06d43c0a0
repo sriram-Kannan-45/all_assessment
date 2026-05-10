@@ -1,0 +1,10 @@
+package q3;
+
+class TransactionLimitException extends Exception {
+    double limit;
+
+    public TransactionLimitException(double limit) {
+        super("Transaction limit exceeded");
+        this.limit = limit;
+    }
+}

@@ -1,0 +1,42 @@
+package com.pages;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.support.ui.ExpectedConditions;
+
+public class LoginPage extends BasePage
+
+{
+
+	public LoginPage(WebDriver driver) {
+		super(driver);
+		// TODO Auto-generated constructor stub
+	}
+
+	By signupLoginBtn = By.xpath("//a[contains(text(),'Signup ')]");
+
+	By loginUsername = By.xpath("//input[@data-qa=\"login-email\" and @placeholder= \"Email Address\"]");
+
+	By loginPassword = By.xpath("//input[@data-qa=\"login-password\" and @placeholder= \"Password\"]");
+
+	By loginBtn = By.xpath("//button[@data-qa=\"login-button\" and text()= \"Login\"]");
+
+	public void login(String email, String password)
+
+	{
+		log.info("Attempting to log in with email: " + email);
+		
+		wait.until(ExpectedConditions.elementToBeClickable(signupLoginBtn)).click();
+
+		wait.until(ExpectedConditions.visibilityOfElementLocated(loginUsername)).sendKeys(email);
+
+		log.info("Entered email: " + email);
+		wait.until(ExpectedConditions.visibilityOfElementLocated(loginPassword)).sendKeys(password);
+
+		log.info("Entered password: " + password);
+		
+		wait.until(ExpectedConditions.elementToBeClickable(loginBtn)).click();
+
+	}
+
+}

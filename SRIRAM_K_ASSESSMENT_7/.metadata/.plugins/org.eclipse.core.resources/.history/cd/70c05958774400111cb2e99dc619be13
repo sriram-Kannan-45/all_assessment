@@ -1,0 +1,37 @@
+package com.test;
+
+import org.testng.Assert;
+import org.testng.annotations.Test;
+import com.pages.Login;
+
+public class LoginTest extends BaseTest {
+
+    @Test
+    public void loginTest() {
+
+        Login login = new Login(getDriver());
+
+        
+        login.clickSignUp("sriram", "sriram" + System.currentTimeMillis() + "@gmail.com");
+
+        
+        login.registerForm(
+                "Test@123",
+                "Sriram",
+                "Titoo",
+                "ABC Pvt Ltd",
+                "Chennai",
+                "Tamil Nadu",
+                "TN",
+                "Chennai",
+                "600001",
+                "9876543210"
+        );
+
+        
+        Assert.assertTrue(
+                getDriver().getPageSource().contains("Account Created"),
+                "Account creation failed"
+        );
+    }
+}

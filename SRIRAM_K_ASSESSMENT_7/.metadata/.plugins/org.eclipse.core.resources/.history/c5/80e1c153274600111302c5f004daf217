@@ -1,0 +1,48 @@
+package com.pages;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.WebDriverWait;
+
+public class BasePage
+
+{
+	
+	WebDriver driver;
+	
+	WebDriverWait wait;
+	
+	public BasePage(WebDriver driver) 
+	
+	{
+        this.driver = driver;
+        
+        this.wait = new WebDriverWait(driver, java.time.Duration.ofSeconds(10));
+        
+	}
+	
+	By signupLoginBtn = By.xpath("//a[contains(text(),'Signup ')]");
+	
+	By loginUsername = By.xpath("//input[@data-qa=\"login-email\" and @placeholder= \"Email Address\"]");
+	
+	By loginPassword = By.xpath("//input[@data-qa=\"login-password\" and @placeholder= \"Password\"]");
+	
+	By loginBtn = By.xpath("//button[@data-qa=\"login-button\" and text()= \"Login\"]");
+	
+	public void login(String email, String password) 
+	
+	{
+
+		wait.until(ExpectedConditions.elementToBeClickable(signupLoginBtn)).click();
+		
+		wait.until(ExpectedConditions.visibilityOfElementLocated(loginUsername)).sendKeys(email);
+		
+		wait.until(ExpectedConditions.visibilityOfElementLocated(loginPassword)).sendKeys(password);
+		
+		wait.until(ExpectedConditions.elementToBeClickable(loginBtn)).click();
+		
+	}
+	
+
+}

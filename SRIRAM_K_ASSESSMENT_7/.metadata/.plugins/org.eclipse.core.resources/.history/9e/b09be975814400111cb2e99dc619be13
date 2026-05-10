@@ -1,0 +1,80 @@
+package com.pages;
+
+import org.openqa.selenium.*;
+import org.openqa.selenium.support.*;
+import org.openqa.selenium.support.ui.*;
+import org.testng.asserts.SoftAssert;
+
+import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.Logger;
+
+public class CheckoutPage {
+
+    WebDriver driver;
+    WebDriverWait wait;
+
+    private static final Logger log = LogManager.getLogger(CheckoutPage.class);
+
+    public CheckoutPage(WebDriver driver) {
+        this.driver = driver;
+        this.wait = new WebDriverWait(driver, java.time.Duration.ofSeconds(10));
+        PageFactory.initElements(driver, this);
+    }
+
+    @FindBy(xpath = "//textarea[@name='message']")
+    WebElement comment;
+
+    @FindBy(xpath = "//a[contains(text(),'Place Order')]")
+    WebElement placeOrder;
+
+    @FindBy(name = "name_on_card")
+    WebElement name;
+
+    @FindBy(name = "card_number")
+    WebElement card;
+
+    @FindBy(name = "cvc")
+    WebElement cvc;
+
+    @FindBy(name = "expiry_month")
+    WebElement month;
+
+    @FindBy(name = "expiry_year")
+    WebElement year;
+
+    @FindBy(id = "submit")
+    WebElement payBtn;
+
+    @FindBy(xpath = "//h2[contains(text(),'Order Placed')]")
+    WebElement confirmation;
+
+    public void completeCheckout() {
+
+        log.info("Starting checkout");
+
+        wait.until(ExpectedConditions.visibilityOf(comment)).sendKeys("Test order");
+
+        placeOrder.click();
+
+        log.info("Entering payment details");
+
+        wait.until(ExpectedConditions.visibilityOf(name)).sendKeys("Sriram");
+        card.sendKeys("1234567890123456");
+        cvc.sendKeys("123");
+        month.sendKeys("12");
+        year.sendKeys("2030");
+
+        payBtn.click();
+
+        String actual = wait.until(ExpectedConditions.visibilityOf(confirmation)).getText();
+
+       
+        SoftAssert soft = new SoftAssert();
+
+        soft.assertEquals(actual, "WRONG MESSAGE");  
+
+        soft.assertAll();
+
+        log.info("Checkout completed");
+    }
+}

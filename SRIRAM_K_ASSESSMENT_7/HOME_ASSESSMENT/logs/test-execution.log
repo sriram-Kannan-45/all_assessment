@@ -1,0 +1,78 @@
+[INFO ] 2026-05-03 18:51:48.656 [TestNG-PoolService-1] DemoListeners - Test Started: invalidLoginTest
+[INFO ] 2026-05-03 18:51:48.695 [TestNG-PoolService-1] BasePage - Initializing BasePage with WebDriver
+[INFO ] 2026-05-03 18:51:48.698 [TestNG-PoolService-1] BasePage - Setting up WebDriverWait with 10 seconds timeout
+[INFO ] 2026-05-03 18:51:48.704 [TestNG-PoolService-1] BasePage - Attempting to log in with invalid credentials: sriram@gmail.com
+[INFO ] 2026-05-03 18:51:48.789 [TestNG-PoolService-1] DemoListeners - Test Started: loginTest
+[INFO ] 2026-05-03 18:51:48.794 [TestNG-PoolService-1] BasePage - Initializing BasePage with WebDriver
+[INFO ] 2026-05-03 18:51:48.794 [TestNG-PoolService-1] BasePage - Setting up WebDriverWait with 10 seconds timeout
+[INFO ] 2026-05-03 18:51:48.795 [TestNG-PoolService-1] BasePage - Attempting to log in with email: sriramtitoo@gmail.com
+[INFO ] 2026-05-03 18:51:53.332 [TestNG-PoolService-1] BasePage - Entered email: sriramtitoo@gmail.com
+[INFO ] 2026-05-03 18:51:53.749 [TestNG-PoolService-1] BasePage - Entered password: Test@123
+[INFO ] 2026-05-03 18:51:54.717 [TestNG-PoolService-1] BasePage - Entered email: sriram@gmail.com
+[INFO ] 2026-05-03 18:51:54.901 [TestNG-PoolService-1] BasePage - Entered password: titoo
+[INFO ] 2026-05-03 18:51:55.083 [TestNG-PoolService-1] BasePage - Clicked on login button
+[INFO ] 2026-05-03 18:51:55.093 [TestNG-PoolService-1] BasePage - Waiting for error message to be visible after invalid login attempt
+[INFO ] 2026-05-03 18:52:19.615 [TestNG-PoolService-1] DemoListeners - Test Passed: invalidLoginTest
+[INFO ] 2026-05-03 18:52:39.929 [TestNG-PoolService-1] BasePage - Clicked on login button
+[INFO ] 2026-05-03 18:52:39.929 [TestNG-PoolService-1] BasePage - Waiting for logout button to be visible after login
+[INFO ] 2026-05-03 18:52:39.993 [TestNG-PoolService-1] DemoListeners - Test Passed: loginTest
+[INFO ] 2026-05-03 19:03:18.768 [TestNG-PoolService-1] DemoListeners - Test Started: loginTest
+[INFO ] 2026-05-03 19:03:18.812 [TestNG-PoolService-1] BasePage - Initializing BasePage with WebDriver
+[INFO ] 2026-05-03 19:03:18.812 [TestNG-PoolService-1] BasePage - Setting up WebDriverWait with 10 seconds timeout
+[INFO ] 2026-05-03 19:03:18.833 [TestNG-PoolService-1] BasePage - Attempting to log in with email: sriramtitoo@gmail.com
+[INFO ] 2026-05-03 19:03:23.893 [TestNG-PoolService-1] DemoListeners - Test Started: invalidLoginTest
+[INFO ] 2026-05-03 19:03:23.896 [TestNG-PoolService-1] BasePage - Initializing BasePage with WebDriver
+[INFO ] 2026-05-03 19:03:23.896 [TestNG-PoolService-1] BasePage - Setting up WebDriverWait with 10 seconds timeout
+[INFO ] 2026-05-03 19:03:23.897 [TestNG-PoolService-1] BasePage - Attempting to log in with invalid credentials: sriram@gmail.com
+[INFO ] 2026-05-03 19:03:27.278 [TestNG-PoolService-1] DemoListeners - Test Started: existingUserLoginTest
+[INFO ] 2026-05-03 19:03:27.282 [TestNG-PoolService-1] BasePage - Initializing BasePage with WebDriver
+[INFO ] 2026-05-03 19:03:27.282 [TestNG-PoolService-1] BasePage - Setting up WebDriverWait with 10 seconds timeout
+[INFO ] 2026-05-03 19:03:27.289 [TestNG-PoolService-1] BasePage - Attempting to sign up with existing user: Sriram
+[INFO ] 2026-05-03 19:03:30.241 [TestNG-PoolService-1] BasePage - Entered email: sriramtitoo@gmail.com
+[INFO ] 2026-05-03 19:03:31.062 [TestNG-PoolService-1] BasePage - Entered password: Test@123
+[INFO ] 2026-05-03 19:03:35.274 [TestNG-PoolService-1] BasePage - Entered email: sriram@gmail.com
+[INFO ] 2026-05-03 19:03:35.654 [TestNG-PoolService-1] BasePage - Entered password: titoo
+[ERROR] 2026-05-03 19:03:38.804 [TestNG-PoolService-1] DemoListeners - Test Failed: existingUserLoginTest. Screenshot saved at: screenshots/screenshot_1777815217594.png
+[INFO ] 2026-05-03 19:03:41.871 [TestNG-PoolService-1] BasePage - Clicked on login button
+[INFO ] 2026-05-03 19:03:41.871 [TestNG-PoolService-1] BasePage - Waiting for error message to be visible after invalid login attempt
+[INFO ] 2026-05-03 19:03:42.127 [TestNG-PoolService-1] DemoListeners - Test Passed: invalidLoginTest
+[INFO ] 2026-05-03 19:04:19.133 [TestNG-PoolService-1] BasePage - Clicked on login button
+[INFO ] 2026-05-03 19:04:19.136 [TestNG-PoolService-1] BasePage - Waiting for logout button to be visible after login
+[INFO ] 2026-05-03 19:04:20.415 [TestNG-PoolService-1] DemoListeners - Test Passed: loginTest
+[INFO ] 2026-05-03 19:12:39.965 [TestNG-PoolService-1] DemoListeners - Test Started: invalidLoginTest
+[INFO ] 2026-05-03 19:12:39.986 [TestNG-PoolService-1] BasePage - Initializing BasePage
+[INFO ] 2026-05-03 19:12:39.989 [TestNG-PoolService-1] BasePage - Invalid login test
+[INFO ] 2026-05-03 19:13:02.657 [TestNG-PoolService-1] DemoListeners - Test Started: loginTest
+[INFO ] 2026-05-03 19:13:02.664 [TestNG-PoolService-1] BasePage - Initializing BasePage
+[INFO ] 2026-05-03 19:13:02.665 [TestNG-PoolService-1] BasePage - Login with: sriramtitoo@gmail.com
+[INFO ] 2026-05-03 19:13:03.985 [TestNG-PoolService-1] DemoListeners - Test Started: existingUserLoginTest
+[INFO ] 2026-05-03 19:13:03.987 [TestNG-PoolService-1] BasePage - Initializing BasePage
+[INFO ] 2026-05-03 19:13:03.988 [TestNG-PoolService-1] BasePage - Existing user test
+[ERROR] 2026-05-03 19:13:14.951 [TestNG-PoolService-1] DemoListeners - Test Failed: existingUserLoginTest. Screenshot saved at: screenshots/screenshot_1777815794635.png
+[INFO ] 2026-05-03 19:13:21.895 [TestNG-PoolService-1] DemoListeners - Test Passed: loginTest
+[INFO ] 2026-05-03 19:13:28.093 [TestNG-PoolService-1] DemoListeners - Test Passed: invalidLoginTest
+[INFO ] 2026-05-03 19:15:04.921 [TestNG-PoolService-1] DemoListeners - Test Started: existingUserLoginTest
+[INFO ] 2026-05-03 19:15:04.952 [TestNG-PoolService-1] BasePage - Initializing BasePage
+[INFO ] 2026-05-03 19:15:04.954 [TestNG-PoolService-1] BasePage - Existing user test
+[ERROR] 2026-05-03 19:15:15.773 [TestNG-PoolService-1] DemoListeners - Test Failed: existingUserLoginTest. Screenshot saved at: screenshots/screenshot_1777815915528.png
+[INFO ] 2026-05-03 19:16:11.020 [TestNG-PoolService-1] DemoListeners - Test Started: invalidLoginTest
+[INFO ] 2026-05-03 19:16:11.022 [TestNG-PoolService-1] BasePage - Initializing BasePage
+[INFO ] 2026-05-03 19:16:11.022 [TestNG-PoolService-1] BasePage - Invalid login test
+[WARN ] 2026-05-03 19:16:16.622 [TestNG-PoolService-1] BasePage - Normal click failed, using JS click
+[INFO ] 2026-05-03 19:16:20.357 [TestNG-PoolService-1] DemoListeners - Test Passed: invalidLoginTest
+[INFO ] 2026-05-03 19:17:15.472 [TestNG-PoolService-1] DemoListeners - Test Started: loginTest
+[INFO ] 2026-05-03 19:17:15.474 [TestNG-PoolService-1] BasePage - Initializing BasePage
+[INFO ] 2026-05-03 19:17:15.474 [TestNG-PoolService-1] BasePage - Login with: sriramtitoo@gmail.com
+[INFO ] 2026-05-03 19:17:25.158 [TestNG-PoolService-1] DemoListeners - Test Passed: loginTest
+[INFO ] 2026-05-03 19:23:39.383 [TestNG-PoolService-1] DemoListeners - Test Started: existingUserLoginTest
+[INFO ] 2026-05-03 19:23:39.416 [TestNG-PoolService-1] BasePage - Initializing BasePage
+[INFO ] 2026-05-03 19:23:39.423 [TestNG-PoolService-1] BasePage - Existing user test
+[INFO ] 2026-05-03 19:23:44.232 [TestNG-PoolService-1] DemoListeners - Test Started: invalidLoginTest
+[INFO ] 2026-05-03 19:23:44.234 [TestNG-PoolService-1] BasePage - Initializing BasePage
+[INFO ] 2026-05-03 19:23:44.235 [TestNG-PoolService-1] BasePage - Invalid login test
+[INFO ] 2026-05-03 19:23:49.936 [TestNG-PoolService-1] DemoListeners - Test Started: loginTest
+[INFO ] 2026-05-03 19:23:49.948 [TestNG-PoolService-1] BasePage - Initializing BasePage
+[INFO ] 2026-05-03 19:23:49.948 [TestNG-PoolService-1] BasePage - Login with: sriramtitoo@gmail.com
+[INFO ] 2026-05-03 19:24:05.163 [TestNG-PoolService-1] DemoListeners - Test Passed: existingUserLoginTest
+[INFO ] 2026-05-03 19:24:43.710 [TestNG-PoolService-1] DemoListeners - Test Passed: invalidLoginTest
+[INFO ] 2026-05-03 19:24:50.507 [TestNG-PoolService-1] DemoListeners - Test Passed: loginTest

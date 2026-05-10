@@ -1,0 +1,52 @@
+package com.tests;
+
+import org.testng.annotations.Test;
+import org.testng.annotations.BeforeMethod;
+import org.testng.annotations.AfterMethod;
+import org.testng.annotations.DataProvider;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeOptions;
+
+public class BaseTest {
+	
+	public static ThreadLocal<WebDriver> driver = new ThreadLocal<>();
+	
+	
+	
+  
+  @BeforeMethod
+  public void beforeMethod() 
+  
+  {
+	  ChromeOptions option = new ChromeOptions();
+	  
+	  driver.set(new org.openqa.selenium.chrome.ChromeDriver(option));
+	  
+	  getDriver().manage().window().maximize();
+	  
+	  getDriver().get("https://automationexercise.com/");
+	  
+	  
+	  
+  }
+
+  public static WebDriver getDriver() {
+	// TODO Auto-generated method stub
+	return driver.get();
+}
+
+  @AfterMethod
+  public void afterMethod() 
+  
+  {
+	  
+		if (getDriver() != null) {
+			getDriver().quit();
+			driver.remove();
+		}
+  }
+
+
+  
+}

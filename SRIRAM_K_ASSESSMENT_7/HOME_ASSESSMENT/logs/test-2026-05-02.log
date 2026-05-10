@@ -1,0 +1,26 @@
+[INFO ] 2026-05-02 18:46:03.332 [main] BasePage - Initializing BasePage with WebDriver
+[INFO ] 2026-05-02 18:46:03.336 [main] BasePage - Setting up WebDriverWait with 10 seconds timeout
+[INFO ] 2026-05-02 18:46:03.340 [main] BasePage - Attempting to log in with email: sriramtitoo@gmail.com
+[INFO ] 2026-05-02 18:46:10.120 [main] BasePage - Entered email: sriramtitoo@gmail.com
+[INFO ] 2026-05-02 18:46:10.281 [main] BasePage - Entered password: Test@123
+[INFO ] 2026-05-02 18:52:19.470 [TestNG-PoolService-1] BasePage - Initializing BasePage with WebDriver
+[INFO ] 2026-05-02 18:52:19.473 [TestNG-PoolService-1] BasePage - Setting up WebDriverWait with 10 seconds timeout
+[INFO ] 2026-05-02 18:52:19.475 [TestNG-PoolService-1] BasePage - Attempting to log in with email: sriramtitoo@gmail.com
+[INFO ] 2026-05-02 18:52:25.360 [TestNG-PoolService-1] BasePage - Entered email: sriramtitoo@gmail.com
+[INFO ] 2026-05-02 18:52:25.461 [TestNG-PoolService-1] BasePage - Entered password: Test@123
+[INFO ] 2026-05-02 18:52:32.007 [TestNG-PoolService-1] BasePage - Clicked on login button
+[INFO ] 2026-05-02 18:52:32.007 [TestNG-PoolService-1] BasePage - Waiting for logout button to be visible after login
+[INFO ] 2026-05-02 19:14:06.331 [TestNG-PoolService-1] BasePage - Initializing BasePage with WebDriver
+[INFO ] 2026-05-02 19:14:06.351 [TestNG-PoolService-1] BasePage - Setting up WebDriverWait with 10 seconds timeout
+[INFO ] 2026-05-02 19:14:06.368 [TestNG-PoolService-1] BasePage - Attempting to log in with invalid credentials: sriram@gmail.com
+[INFO ] 2026-05-02 19:14:17.213 [TestNG-PoolService-1] BasePage - Entered email: sriram@gmail.com
+[INFO ] 2026-05-02 19:14:18.002 [TestNG-PoolService-1] BasePage - Entered password: titoo
+[INFO ] 2026-05-02 19:14:21.603 [TestNG-PoolService-1] BasePage - Clicked on login button
+[INFO ] 2026-05-02 19:14:21.603 [TestNG-PoolService-1] BasePage - Waiting for error message to be visible after invalid login attempt
+[INFO ] 2026-05-02 19:14:43.858 [TestNG-PoolService-1] BasePage - Initializing BasePage with WebDriver
+[INFO ] 2026-05-02 19:14:43.859 [TestNG-PoolService-1] BasePage - Setting up WebDriverWait with 10 seconds timeout
+[INFO ] 2026-05-02 19:14:43.859 [TestNG-PoolService-1] BasePage - Attempting to log in with email: sriramtitoo@gmail.com
+[INFO ] 2026-05-02 19:14:47.814 [TestNG-PoolService-1] BasePage - Entered email: sriramtitoo@gmail.com
+[INFO ] 2026-05-02 19:14:48.007 [TestNG-PoolService-1] BasePage - Entered password: Test@123
+[INFO ] 2026-05-02 19:14:58.661 [TestNG-PoolService-1] BasePage - Clicked on login button
+[INFO ] 2026-05-02 19:14:58.661 [TestNG-PoolService-1] BasePage - Waiting for logout button to be visible after login

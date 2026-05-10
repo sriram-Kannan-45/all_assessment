@@ -1,0 +1,55 @@
+package DemoPak;
+
+
+import java.time.Duration;
+
+import org.openqa.selenium.*;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.WebDriverWait;
+
+
+public class demoblaze 
+{
+
+	public static void main(String[] args) 
+	
+	{
+		// TODO Auto-generated method stub
+
+		WebDriver driver = new ChromeDriver();
+		
+		driver.manage().window().maximize();
+		
+		driver.get("https://demoblaze.com/");
+		
+		WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(10));
+		
+		wait.until(ExpectedConditions.elementToBeClickable(By.xpath("//a[text()=\"Log in\"]"))).click();
+		
+		
+		
+		wait.until(ExpectedConditions.visibilityOfElementLocated(By.xpath("//input[@id=\"loginusername\"]"))).sendKeys("sriram123");
+		wait.until(ExpectedConditions.visibilityOfElementLocated(By.xpath("//input[@id=\"loginpassword\"]"))).sendKeys("12345");
+		wait.until(ExpectedConditions.elementToBeClickable(By.xpath("//button[text()=\"Log in\"]"))).click();
+		
+		String actual = wait.until(ExpectedConditions.visibilityOfElementLocated(By.xpath("a[id=\"nameofuser\"]"))).getText();
+		
+		String expexted = "Welcome sriram123";
+		
+		if (actual.equals(expexted))
+		{
+			System.out.println("Login Successful");
+		}
+		
+		else
+		{
+			System.out.println("Login Unsuccessful");
+		}
+
+				
+		
+//		driver.quit();
+	}
+
+}
